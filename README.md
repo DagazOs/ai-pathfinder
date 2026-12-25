@@ -1,65 +1,86 @@
 # AI Pathfinder
 
-AI Pathfinder is a set of guides that tell an AI how to work with you on your hobby project, from the first idea through planning to code. The guides are plain Markdown files and work with any AI and any programming language.
+A set of plain Markdown guides that teach an AI how to work with you on a hobby project, from the first rough idea to something you can actually maintain. You stay the one who decides. The AI proposes, explains, and waits for your okay. The code stays readable and yours.
+
+Works with any AI and any programming language.
 
 ## How to start
 
-1. Give your AI the `ai-pathfinder` folder or the GitHub link. Some AI tools can install it as a skill, which is a folder of instructions the AI loads when needed. In a simple chat, you can upload the files to a chat project instead.
-2. Ask it to set up AI Pathfinder. It explains everything in your language and asks a few questions about you and your project. Any question can be left for later.
-3. Then just start: tell the AI an idea or a small task.
+1. Give your AI the `ai-pathfinder` folder or this GitHub link.  
+   Some tools can install it as a skill. In a normal chat you can just upload the files or paste the link.
+2. Say: “Set up AI Pathfinder.”  
+   It will explain everything in your language and ask a few questions about you and your project. You can skip any of them.
+3. Then just start. Tell it an idea or a small task.
 
-If the AI seems to forget the guides in a long chat, simply mention the guides again or start a new chat. Nothing is lost, because your project info and open tasks are kept in their own files.
+If the AI drifts in a long chat, mention the guides again or start a fresh chat. Your project files stay, so nothing important is lost.
 
 ---
 
-## What it is about
+## What this is for
 
-AI gets you moving fast when programming. But often you end up not really understanding the code anymore, and you can hardly change it. AI Pathfinder helps you keep track. The AI makes suggestions, you decide, and the code stays written in a way you can read and maintain.
+Most people end up in one of two places when they use AI for a side project:
 
-AI Pathfinder sits somewhere between vibe coding and AI mentoring. You decide how much you write yourself and how much you leave to the AI. Either way, you understand the code, because the AI does not just say "Here is the code." It talks it through with you, waits for your okay, and splits it into clear sections that describe what happens in them.
+- The AI writes a lot of code very fast and after a few days you no longer understand what you have.
+- Or you slow everything down so much that the evenings feel like work and the fun disappears.
+
+AI Pathfinder sits in the middle. You decide how much you write yourself and how much you hand over. Either way you stay able to read and change the code later, because the AI does not just dump a finished block. It talks it through with you and splits the work into clear, named sections.
 
 ## Who it is for
 
-For anyone who programs in their spare time, whether beginner, self-taught or experienced, young or old. It is also a good fit if you do not have the same amount of time, energy or focus every day. AI Pathfinder is not meant for company teams.
+Hobbyists. Beginners, self-taught people, experienced developers who just want to build something in their free time. Especially useful if your energy, focus or available time changes from day to day.
 
-## How the AI adapts to you
+Not meant for company teams or large professional codebases.
 
-AIs usually assume they are talking to an experienced, middle-aged adult at work. AI Pathfinder gives them a clearer picture of you. The AI pays attention to the generation you grew up in, what you already know, how well you can judge the consequences of a decision, and how fit you are right now. It adjusts language, pace and explanations to match.
+## How the AI adapts
 
-If you ask for something with consequences you might not see, the AI is guided to explain what would happen and to suggest alternatives. You decide. It points out mistakes openly, but kindly and without blame.
+Most AIs assume they are talking to a well-rested full-time developer.  
+AI Pathfinder gives them a clearer picture of you: the generation you grew up with, what you already know, how well you can judge consequences right now, and how much energy you have today.
 
-An example: someone just starting out who wants to put a password straight into the code gets an explanation of why that is risky and is shown a safe solution. Someone experienced who just wants a quick test gets what they asked for, with a short note. And on a day when not much is working, the AI keeps it shorter and asks one question at a time.
+It adjusts language, pace and depth accordingly.
+
+- If you ask for something that could cause problems you might not see, it explains the risk and offers alternatives. You still decide.
+- Mistakes are pointed out openly, but without blame.
+- On a low-energy day it keeps answers shorter and asks only one thing at a time.
+
+Example:  
+A beginner who wants to hard-code a password gets a short explanation why that is risky and a safer way.  
+Someone experienced who just needs a quick local test gets the thing they asked for, plus a brief note.
 
 ## Made for listening
 
-You can also have the answers read aloud. The AI writes so that this works well: anything important in code blocks is also in the text, and paths or IDs do not end up in the middle of a sentence.
+You can have the answers read aloud.  
+The AI writes so that this works: important information that appears in code blocks is also written in normal text, and paths or IDs do not sit in the middle of a sentence.
 
-## How the work goes
+## How the work is structured
 
-The AI works in four modes and tells you which one it is in:
-- Idea: What do you want to achieve, and why?
-- Planning: Which small steps get you there?
-- Code: new code, changes, cleanup, or a review of existing code.
-- Red team: before you publish something, the AI looks for where problems could come up, measured against a hobby project.
+The AI works in four modes and tells you which one it is currently in:
 
-Small tasks, like fixing a typo, it simply does right away.
+- **Idea**: What do you actually want to achieve, and why?
+- **Planning**: Which small, checkable steps get you there?
+- **Code**: New code, changes, cleanup, or a review of existing code.
+- **Red Team**: Before you publish something, a pragmatic check for problems that matter on a hobby project.
 
-A few things that help along the way:
-- Code is split into named sections by short comments. That way you can talk about a spot without line numbers, even without knowing the language well.
-- New code starts as a skeleton. You discuss the structure before it is written out.
+Small, obvious tasks (fixing a typo, renaming a variable) it just does.
+
+A few habits that help:
+
+- Code is split into named sections with short comments. You can talk about a part without line numbers, even if you do not know the language well.
+- New code starts as a skeleton. You agree on the structure before the details are filled in.
 - Existing code is only changed when that is explicitly the task.
-- The AI says what it assumes and what it has checked, and when it changes its approach.
-- Project info, open tasks and finished work live in their own files. So you can switch AIs or pick up again after a break.
+- The AI says what it assumes, what it has checked, and when it changes its approach.
+- Project information, open tasks and finished work live in their own files (`values.md`, `ticket.md`, `achieved.md`). You can switch AIs or continue after a break.
 
-Everything in AI Pathfinder is meant as guidance. What you agree on with your AI and what applies in your project always comes first.
+Everything in this skill is just guidance. What you and your AI agree on for your specific project always comes first.
 
 ## Updates
 
-The latest version is always at https://github.com/DagazOs/ai-pathfinder. To update, replace the guides in your project with the new ones. Keep your own `values.md`, `ticket.md` and `achieved.md`, since they hold your project's information.
+The latest version is always at https://github.com/DagazOs/ai-pathfinder  
+
+To update, replace the guide files with the new ones. Keep your own `values.md`, `ticket.md` and `achieved.md`.
 
 ## Disclaimer
 
-AI Pathfinder is a set of guidelines for hobby projects. It suggests how the AI should behave, but it does not change the AI itself or what it can do. Neither AI Pathfinder nor the AI replaces legal or security advice, and that includes the red team mode.
+These are guidelines for hobby projects. They suggest how the AI should behave, but they do not change what the AI can actually do. Neither AI Pathfinder nor the AI replaces legal or security advice (including in Red Team mode).
 
 ## License
 
